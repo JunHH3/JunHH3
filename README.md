@@ -55,7 +55,7 @@ Java · Spring Boot 기반 백엔드 개발자 지망생
 
 ### 📊 GITHUB STATS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JunHH3&show_icons=true&theme=radical&hide_border=true&hide_rank=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JunHH3&show_icons=true&theme=radical&hide_border=true&hide_rank=true&hide=stars,issues,contribs)
 
 <br>
 
